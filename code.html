@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "tertiary-fixed-dim": "#77a1ff",
+                  "on-secondary": "#004d57",
+                  "on-tertiary": "#001d4e",
+                  "on-tertiary-container": "#000000",
+                  "tertiary-dim": "#0f6df3",
+                  "secondary-fixed": "#26e6ff",
+                  "secondary-container": "#006875",
+                  "on-secondary-container": "#e8fbff",
+                  "on-tertiary-fixed-variant": "#003580",
+                  "on-surface-variant": "#adaaaa",
+                  "surface-variant": "#262626",
+                  "tertiary": "#6e9bff",
+                  "surface-bright": "#2c2c2c",
+                  "surface-container-high": "#20201f",
+                  "surface": "#0e0e0e",
+                  "inverse-surface": "#fcf9f8",
+                  "outline": "#767575",
+                  "surface-container-low": "#131313",
+                  "secondary": "#00e3fd",
+                  "error-dim": "#d73357",
+                  "primary-dim": "#7e51ff",
+                  "on-background": "#ffffff",
+                  "secondary-fixed-dim": "#00d7f0",
+                  "tertiary-fixed": "#8eafff",
+                  "primary": "#b6a0ff",
+                  "on-secondary-fixed-variant": "#005964",
+                  "primary-container": "#a98fff",
+                  "on-primary": "#340090",
+                  "tertiary-container": "#2778fe",
+                  "on-error": "#490013",
+                  "inverse-primary": "#6834eb",
+                  "on-primary-fixed": "#000000",
+                  "surface-container-highest": "#262626",
+                  "error-container": "#a70138",
+                  "error": "#ff6e84",
+                  "on-primary-fixed-variant": "#32008a",
+                  "background": "#0e0e0e",
+                  "on-secondary-fixed": "#003a42",
+                  "on-surface": "#ffffff",
+                  "on-error-container": "#ffb2b9",
+                  "surface-tint": "#b6a0ff",
+                  "on-tertiary-fixed": "#00163d",
+                  "secondary-dim": "#00d4ec",
+                  "inverse-on-surface": "#565555",
+                  "surface-container": "#1a1a1a",
+                  "primary-fixed-dim": "#9c7eff",
+                  "primary-fixed": "#a98fff",
+                  "surface-container-lowest": "#000000",
+                  "surface-dim": "#0e0e0e",
+                  "on-primary-container": "#280072",
+                  "outline-variant": "#484847"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "fontFamily": {
+                  "headline": ["Space Grotesk"],
+                  "body": ["Inter"],
+                  "label": ["Inter"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .neon-grid {
+      background-image: radial-gradient(rgba(182, 160, 255, 0.1) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    .glass-card {
+      backdrop-filter: blur(20px);
+      background-color: rgba(19, 19, 19, 0.6);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar Implementation -->
+<nav class="fixed top-0 w-full z-50 bg-neutral-950/40 backdrop-blur-xl shadow-[0_0_40px_rgba(124,77,255,0.08)]">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-white uppercase font-headline">
+        NEON_LAB
+      </div>
+<div class="hidden md:flex items-center gap-8 font-headline tracking-tight">
+<a class="text-neutral-400 hover:text-white transition-colors duration-300" href="#projects">Experience</a>
+<a class="text-cyan-400 font-bold border-b-2 border-cyan-400 pb-1" href="#projects">Projects</a>
+<a class="text-neutral-400 hover:text-white transition-colors duration-300" href="#research">Research</a>
+<a class="text-neutral-400 hover:text-white transition-colors duration-300" href="#contact">Contact</a>
+</div>
+<button class="bg-primary hover:bg-primary-container text-on-primary px-6 py-2 rounded-full font-bold text-sm transition-all duration-200 active:scale-95">
+        Resume
+      </button>
+</div>
+</nav>
+<main class="neon-grid">
+<!-- Hero Section -->
+<section class="min-h-screen flex flex-col justify-center px-8 pt-20 relative overflow-hidden">
+<div class="absolute top-1/4 -left-20 w-96 h-96 bg-primary/20 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-secondary/10 blur-[120px] rounded-full"></div>
+<div class="max-w-7xl mx-auto w-full z-10">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-high border border-outline-variant/30 text-secondary text-xs font-bold tracking-widest uppercase mb-6">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+          Available for Opportunities
+        </div>
+<h1 class="text-6xl md:text-8xl font-headline font-bold tracking-tighter leading-none mb-6">
+<span class="block">ALEX</span>
+<span class="block bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">THORNE</span>
+</h1>
+<p class="max-w-2xl text-xl text-on-surface-variant font-light leading-relaxed mb-10">
+          Full Stack Developer | Building Scalable Web Applications | Interested in AI Systems
+        </p>
+<div class="flex flex-wrap gap-4">
+<button class="px-8 py-4 bg-primary text-on-primary rounded-full font-bold text-sm transition-all hover:shadow-[0_0_20px_rgba(182,160,255,0.4)] active:scale-95">
+            View Projects
+          </button>
+<button class="px-8 py-4 bg-surface-container-low border border-outline-variant/30 text-secondary rounded-full font-bold text-sm transition-all hover:bg-surface-container-high active:scale-95">
+            Download Resume
+          </button>
+<button class="px-8 py-4 text-on-surface/70 hover:text-on-surface underline underline-offset-8 decoration-primary transition-all text-sm font-bold">
+            Contact Me
+          </button>
+</div>
+</div>
+</section>
+<!-- About Me Section -->
+<section class="py-24 px-8 bg-surface-container-low" id="about">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-16 items-center">
+<div class="w-full md:w-1/3 relative group">
+<div class="absolute inset-0 bg-gradient-to-tr from-primary to-secondary rounded-2xl rotate-3 group-hover:rotate-6 transition-transform"></div>
+<img alt="Alex Thorne" class="relative z-10 rounded-2xl grayscale hover:grayscale-0 transition-all duration-500 border border-white/10 aspect-square object-cover" data-alt="Professional portrait of a young male computer science student with a friendly expression in a modern office environment with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXrwcmKtrsCLUd8qX4SL4bO_pnLGAQkWZ5ZU79dkwb0axMvc_sWbGhVjMqFKdZBFQKx5talpPWTj4AKaeDdToHSo9bp5Kbl31NbpncXObNsmP7iDZTAGV1TuvtkVO8LdQ7jP1NxCT0rI8IqYB_d3MmMVVbrT3GpRHdzHpEFuZ2WwWcQpPVcuucvXbPQKX_t6MFs1rGGFyb3YxFfI_QMqXt7CPxu1HMynCMuyQmxvyq2i38U-JPddkFpcskEAUwDvcoVNYR8OrgckSH"/>
+</div>
+<div class="w-full md:w-2/3">
+<h2 class="text-3xl font-headline font-bold mb-8 flex items-center gap-4">
+            Computational Sophistication <span class="w-12 h-[2px] bg-secondary"></span>
+</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-6">
+            Currently pursuing my Computer Science degree with a focus on high-performance distributed systems. My academic journey is fueled by a passion for architectural precision and systemic efficiency.
+          </p>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-8">
+            My research focuses on distributed consensus algorithms and their applications in decentralized AI networks. I bridge the gap between theoretical complexity and practical, scalable engineering.
+          </p>
+<div class="grid grid-cols-2 gap-8">
+<div class="p-6 rounded-xl bg-surface-container-highest/50 border border-outline-variant/10">
+<div class="text-primary text-3xl font-bold font-headline mb-1">3.9+</div>
+<div class="text-xs uppercase tracking-widest text-on-surface-variant font-bold">Cumulative GPA</div>
+</div>
+<div class="p-6 rounded-xl bg-surface-container-highest/50 border border-outline-variant/10">
+<div class="text-secondary text-3xl font-bold font-headline mb-1">500+</div>
+<div class="text-xs uppercase tracking-widest text-on-surface-variant font-bold">Git Contributions</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Timeline -->
+<section class="py-24 px-8">
+<div class="max-w-7xl mx-auto">
+<h2 class="text-3xl font-headline font-bold mb-16 text-center">Engineering Trajectory</h2>
+<div class="relative space-y-12 before:absolute before:left-0 md:before:left-1/2 before:w-[2px] before:h-full before:bg-outline-variant/20">
+<!-- Item 1 -->
+<div class="relative flex flex-col md:flex-row gap-8 md:gap-0 items-center">
+<div class="md:w-1/2 md:pr-12 md:text-right">
+<div class="text-secondary font-headline font-bold text-sm mb-2">MAY 2023 - AUG 2023</div>
+<h3 class="text-xl font-bold mb-2">Software Engineering Intern</h3>
+<p class="text-on-surface-variant">Cloud Infrastructure Team @ Nexus Tech</p>
+</div>
+<div class="absolute left-0 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-primary border-4 border-surface shadow-[0_0_15px_rgba(182,160,255,0.6)] z-10"></div>
+<div class="md:w-1/2 md:pl-12">
+<div class="p-6 rounded-xl bg-surface-container-low border border-outline-variant/10 hover:border-primary/30 transition-all">
+<ul class="text-sm space-y-2 text-on-surface-variant list-disc pl-4">
+<li>Optimized Kubernetes deployment pipelines reducing spin-up time by 40%</li>
+<li>Implemented distributed tracing using OpenTelemetry across 15+ microservices</li>
+<li>Refactored legacy Go services into event-driven architecture</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="py-24 px-8 bg-surface-container-low" id="projects">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="text-4xl font-headline font-bold mb-4">Laboratory Output</h2>
+<p class="text-on-surface-variant">Selected engineering artifacts and experimental systems.</p>
+</div>
+<div class="hidden md:block text-outline-variant font-headline text-8xl opacity-10">01-03</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Project 1 -->
+<div class="group relative flex flex-col rounded-2xl bg-surface-container-high border border-outline-variant/10 overflow-hidden hover:translate-y-[-8px] transition-all duration-300">
+<div class="h-48 overflow-hidden">
+<img alt="Consensus Engine" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Abstract 3D digital visualization of complex blockchain nodes connecting in a dark blue and cyan space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAP10VNaYkZbLbSwUl5IpGcP-DyqWHoD54DGkj1OlJFoO60DmUmNHkWKgsDpfNIGkeZ2RSWbN3RrfBx6lu4cYZhaoKtyluh80pbeiPaICuOBi84abR7o8v8SAwMDHV8YCyGZ3GDcDYvmxlCti2Fw-rE1V2qCkzb99jLUI_hfQ0SAqZ2NOYB896zQu-t19ZfgRh821uFxSnormYuyP0XFe9s70zpUAYzx70J8KORGTFeHn8RQj7sAMdD7AFd_rkhR77_tZLF-86YhM2I"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-xl font-bold font-headline">NEON_CONSENSUS</h3>
+<span class="material-symbols-outlined text-secondary text-sm">settings_input_component</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 flex-grow leading-relaxed">
+                A custom implementation of the Raft algorithm in Rust, optimized for high-throughput sensor data synchronization.
+              </p>
+<div class="flex flex-wrap gap-2 mb-8">
+<span class="px-2 py-1 bg-surface-container-highest rounded text-[10px] font-bold text-primary uppercase">Rust</span>
+<span class="px-2 py-1 bg-surface-container-highest rounded text-[10px] font-bold text-primary uppercase">gRPC</span>
+<span class="px-2 py-1 bg-surface-container-highest rounded text-[10px] font-bold text-primary uppercase">Docker</span>
+</div>
+<div class="flex gap-4">
+<button class="flex-1 py-2 bg-primary text-on-primary rounded font-bold text-xs">Live Demo</button>
+<button class="flex-1 py-2 border border-outline-variant/40 text-on-surface rounded font-bold text-xs hover:bg-white/5 transition-colors">GitHub</button>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="group relative flex flex-col rounded-2xl bg-surface-container-high border border-outline-variant/10 overflow-hidden hover:translate-y-[-8px] transition-all duration-300">
+<div class="h-48 overflow-hidden">
+<img alt="Dev Dashboard" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Futuristic software code dashboard with glowing purple lines of code and data visualization charts" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsYEfGgilhIu17kNWkPO6iB0y66Qg2iGzHugmAwX4feQlrss6lgdr6NHixUBWfPv7K8Q_r9IHAC2ls_hT0Bp1bt0wfCIP58NCBxg_IBy4xMd9-Ue5ZLS9IHhqmqrtfFwRSrsWpunskKt-JbhaZlxxN2CWdByAVoG19Z5e1VyCbeM4qV93vz9PN-gXtObrWb6QbQ4jD9XlYubA1ejHrBMqCggFnZx20C2CKNH-YXGd6NK6k6C83Q3lca3FH-Gv6LdsDkUBwW-XXofej"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-xl font-bold font-headline">VOID_ORCHESTRA</h3>
+<span class="material-symbols-outlined text-secondary text-sm">hub</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 flex-grow leading-relaxed">
+                Full-stack orchestration dashboard for managing ephemeral cloud environments with real-time telemetry.
+              </p>
+<div class="flex flex-wrap gap-2 mb-8">
+<span class="px-2 py-1 bg-surface-container-highest rounded text-[10px] font-bold text-secondary uppercase">Next.js</span>
+<span class="px-2 py-1 bg-surface-container-highest rounded text-[10px] font-bold text-secondary uppercase">Go</span>
+<span class="px-2 py-1 bg-surface-container-highest rounded text-[10px] font-bold text-secondary uppercase">AWS</span>
+</div>
+<div class="flex gap-4">
+<button class="flex-1 py-2 bg-primary text-on-primary rounded font-bold text-xs">Live Demo</button>
+<button class="flex-1 py-2 border border-outline-variant/40 text-on-surface rounded font-bold text-xs hover:bg-white/5 transition-colors">GitHub</button>
+</div>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="group relative flex flex-col rounded-2xl bg-surface-container-high border border-outline-variant/10 overflow-hidden hover:translate-y-[-8px] transition-all duration-300">
+<div class="h-48 overflow-hidden">
+<img alt="AI System" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Digital representation of neural networks with interconnected nodes glowing in purple and blue over a black background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNlO-Ya96_6V3oN6KZtIyCEnwWpX_YddEMsuj_wSnDMI0rsIcwBIkHFiCSTmNxfPjdww4M7WNF5yZnladbCUblw7HhwUbFAykbPdaa8QYKsntMa3cXwXcfaIIv0SbfsWz3_8GRCv2OpY9e-790h15SCGrSdvmXSeG3EJD-M17L31k7bbyKDOp1oYj_yAPGQ93zllfR_yF4D94S4qbNN7Ak9Jomf4F3Sa1kJNalbV8fTLTcCivxGsurOgUOhYKb5Jzpd-2sY_ihdL9I"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-xl font-bold font-headline">NEURAL_GRID</h3>
+<span class="material-symbols-outlined text-secondary text-sm">psychology</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 flex-grow leading-relaxed">
+                Distributed training framework for large-scale language models using P2P resource sharing.
+              </p>
+<div class="flex flex-wrap gap-2 mb-8">
+<span class="px-2 py-1 bg-surface-container-highest rounded text-[10px] font-bold text-tertiary uppercase">PyTorch</span>
+<span class="px-2 py-1 bg-surface-container-highest rounded text-[10px] font-bold text-tertiary uppercase">Python</span>
+<span class="px-2 py-1 bg-surface-container-highest rounded text-[10px] font-bold text-tertiary uppercase">Redis</span>
+</div>
+<div class="flex gap-4">
+<button class="flex-1 py-2 bg-primary text-on-primary rounded font-bold text-xs">Live Demo</button>
+<button class="flex-1 py-2 border border-outline-variant/40 text-on-surface rounded font-bold text-xs hover:bg-white/5 transition-colors">GitHub</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-24 px-8">
+<div class="max-w-7xl mx-auto">
+<h2 class="text-3xl font-headline font-bold mb-16 text-center">Technical Arsenal</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="space-y-6">
+<h3 class="text-sm font-black tracking-widest text-primary uppercase border-b border-primary/20 pb-2">Languages</h3>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 bg-surface-container-high rounded-full text-sm border border-outline-variant/20 hover:border-primary/50 transition-colors">Rust</span>
+<span class="px-4 py-2 bg-surface-container-high rounded-full text-sm border border-outline-variant/20 hover:border-primary/50 transition-colors">Python</span>
+<span class="px-4 py-2 bg-surface-container-high rounded-full text-sm border border-outline-variant/20 hover:border-primary/50 transition-colors">TypeScript</span>
+<span class="px-4 py-2 bg-surface-container-high rounded-full text-sm border border-outline-variant/20 hover:border-primary/50 transition-colors">Go</span>
+<span class="px-4 py-2 bg-surface-container-high rounded-full text-sm border border-outline-variant/20 hover:border-primary/50 transition-colors">C++</span>
+</div>
+</div>
+<div class="space-y-6">
+<h3 class="text-sm font-black tracking-widest text-secondary uppercase border-b border-secondary/20 pb-2">Frameworks</h3>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 bg-surface-container-high rounded-full text-sm border border-outline-variant/20 hover:border-secondary/50 transition-colors">Next.js</span>
+<span class="px-4 py-2 bg-surface-container-high rounded-full text-sm border border-outline-variant/20 hover:border-secondary/50 transition-colors">FastAPI</span>
+<span class="px-4 py-2 bg-surface-container-high rounded-full text-sm border border-outline-variant/20 hover:border-secondary/50 transition-colors">React</span>
+<span class="px-4 py-2 bg-surface-container-high rounded-full text-sm border border-outline-variant/20 hover:border-secondary/50 transition-colors">PyTorch</span>
+<span class="px-4 py-2 bg-surface-container-high rounded-full text-sm border border-outline-variant/20 hover:border-secondary/50 transition-colors">Tailwind</span>
+</div>
+</div>
+<div class="space-y-6">
+<h3 class="text-sm font-black tracking-widest text-tertiary uppercase border-b border-tertiary/20 pb-2">Tools</h3>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 bg-surface-container-high rounded-full text-sm border border-outline-variant/20 hover:border-tertiary/50 transition-colors">Docker</span>
+<span class="px-4 py-2 bg-surface-container-high rounded-full text-sm border border-outline-variant/20 hover:border-tertiary/50 transition-colors">AWS</span>
+<span class="px-4 py-2 bg-surface-container-high rounded-full text-sm border border-outline-variant/20 hover:border-tertiary/50 transition-colors">Git</span>
+<span class="px-4 py-2 bg-surface-container-high rounded-full text-sm border border-outline-variant/20 hover:border-tertiary/50 transition-colors">PostgreSQL</span>
+<span class="px-4 py-2 bg-surface-container-high rounded-full text-sm border border-outline-variant/20 hover:border-tertiary/50 transition-colors">Redis</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Research & Academic Section -->
+<section class="py-24 px-8 bg-surface-container-low relative" id="research">
+<div class="absolute top-0 right-0 p-12 text-outline-variant opacity-5 pointer-events-none">
+<span class="material-symbols-outlined text-[200px]">terminal</span>
+</div>
+<div class="max-w-7xl mx-auto">
+<h2 class="text-3xl font-headline font-bold mb-12">Academic Research</h2>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<div class="p-8 rounded-2xl bg-surface border border-outline-variant/10 hover:border-secondary/30 transition-all flex gap-6">
+<div class="hidden sm:flex flex-col items-center gap-2">
+<span class="text-secondary font-headline font-bold">2024</span>
+<div class="w-[1px] flex-grow bg-outline-variant/30"></div>
+</div>
+<div>
+<h3 class="text-xl font-bold mb-3">Distributed Consensus Algorithms Research</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+                Exploring performance bottlenecks in Raft-based distributed KV stores when subjected to high-latency WAN conditions.
+              </p>
+<div class="inline-flex items-center gap-2 text-xs font-bold text-secondary uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">description</span> Read Publication
+              </div>
+</div>
+</div>
+<div class="p-8 rounded-2xl bg-surface border border-outline-variant/10 hover:border-secondary/30 transition-all flex gap-6">
+<div class="hidden sm:flex flex-col items-center gap-2">
+<span class="text-secondary font-headline font-bold">2023</span>
+<div class="w-[1px] flex-grow bg-outline-variant/30"></div>
+</div>
+<div>
+<h3 class="text-xl font-bold mb-3">Operating Systems Architecture</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+                Advanced coursework in kernel development, memory management, and process scheduling optimization.
+              </p>
+<div class="inline-flex items-center gap-2 text-xs font-bold text-secondary uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">school</span> Coursework Detail
+              </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 px-8" id="contact">
+<div class="max-w-3xl mx-auto text-center mb-16">
+<h2 class="text-5xl font-headline font-bold mb-6">Initiate Connection</h2>
+<p class="text-on-surface-variant text-lg">Interested in collaboration or have a technical inquiry? Send a transmission below.</p>
+</div>
+<div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-5 gap-12">
+<div class="md:col-span-2 space-y-8">
+<div class="p-8 rounded-2xl bg-surface-container-low border border-outline-variant/10">
+<h3 class="font-headline font-bold text-lg mb-6">Contact Metadata</h3>
+<div class="space-y-6">
+<div class="flex items-center gap-4 group">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-xl">alternate_email</span>
+</div>
+<div>
+<div class="text-[10px] text-outline-variant font-bold uppercase tracking-widest">Email</div>
+<div class="text-sm">alex.thorne@lab.dev</div>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-xl">link</span>
+</div>
+<div>
+<div class="text-[10px] text-outline-variant font-bold uppercase tracking-widest">GitHub</div>
+<div class="text-sm">github.com/alex-thorne</div>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-10 h-10 rounded-full bg-tertiary/10 flex items-center justify-center text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-xl">share</span>
+</div>
+<div>
+<div class="text-[10px] text-outline-variant font-bold uppercase tracking-widest">LinkedIn</div>
+<div class="text-sm">linkedin.com/in/alex-thorne</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-3">
+<form class="space-y-4">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="space-y-2">
+<label class="text-[10px] uppercase font-bold tracking-widest text-on-surface-variant ml-2">Name</label>
+<input class="w-full bg-surface-container-highest border-none rounded-xl focus:ring-2 focus:ring-secondary text-sm px-6 py-4 placeholder:text-outline-variant" placeholder="Your Name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-[10px] uppercase font-bold tracking-widest text-on-surface-variant ml-2">Email</label>
+<input class="w-full bg-surface-container-highest border-none rounded-xl focus:ring-2 focus:ring-secondary text-sm px-6 py-4 placeholder:text-outline-variant" placeholder="Your Email" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-[10px] uppercase font-bold tracking-widest text-on-surface-variant ml-2">Message</label>
+<textarea class="w-full bg-surface-container-highest border-none rounded-xl focus:ring-2 focus:ring-secondary text-sm px-6 py-4 placeholder:text-outline-variant resize-none" placeholder="Project details or inquiry..." rows="6"></textarea>
+</div>
+<button class="w-full py-4 bg-gradient-to-r from-primary to-secondary text-on-primary font-bold rounded-xl hover:shadow-[0_0_30px_rgba(182,160,255,0.3)] transition-all" type="submit">
+              Send Message
+            </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Implementation -->
+<footer class="bg-neutral-950 w-full border-t border-white/5">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-12 w-full max-w-7xl mx-auto">
+<div class="text-lg font-black text-white font-headline mb-6 md:mb-0">
+        NEON LABORATORY
+      </div>
+<div class="flex gap-8 mb-8 md:mb-0">
+<a class="text-neutral-500 font-inter text-xs tracking-widest uppercase hover:text-cyan-400 transition-colors opacity-80 hover:opacity-100" href="#">GitHub</a>
+<a class="text-neutral-500 font-inter text-xs tracking-widest uppercase hover:text-cyan-400 transition-colors opacity-80 hover:opacity-100" href="#">LinkedIn</a>
+<a class="text-neutral-500 font-inter text-xs tracking-widest uppercase hover:text-cyan-400 transition-colors opacity-80 hover:opacity-100" href="#">Twitter</a>
+<a class="text-neutral-500 font-inter text-xs tracking-widest uppercase hover:text-cyan-400 transition-colors opacity-80 hover:opacity-100" href="#">Email</a>
+</div>
+<div class="text-neutral-500 font-inter text-[10px] tracking-widest uppercase text-center md:text-right">
+        © 2024 NEON LABORATORY. ENGINEERED FOR PRECISION.
+      </div>
+</div>
+</footer>
+</body></html>
